@@ -1,58 +1,29 @@
-# Await developers
+# Leonardo Romeiro
 
-Desenvolver WEB da ATAK sistemas formado em análise e desenvolvimento de sistemas no SENAI CTM. Aperfeiçoou minhas habilidades em C# com web em principal usando Minimal API, ASP.NET, Blazor e Razor Pages. Resultando em pratica com Java Script, CSS e HTML básico e total fundamentos de SQL Server(Conhecimento em T-SQL), pois utilizado o Entity Framework. Já tenho aptidão usando Visual Studio (principalmente), Visual Studio Code, Postman, Git, GitHub, Docker, Azure Data Studio e SSMS.
+**Desenvolvedor .NET Pleno** · Maringá, PR
 
-# <a href="https://www.linkedin.com/in/leonardoromeiro/" target="_blank"> <img height="30" src="https://github.com/devicons/devicon/blob/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn"> </a> <---
+[<img src="icons/portfolio.svg" width="16" height="16" align="middle" alt=""> Portfólio](https://blue-water-00754770f.4.azurestaticapps.net/) · [<img src="icons/linkedin.svg" width="16" height="16" align="middle" alt=""> LinkedIn](https://www.linkedin.com/in/leonardoromeiro/) · [<img src="icons/mail.svg" width="16" height="16" align="middle" alt=""> E-mail](mailto:leozinwork@gmail.com)
 
-## More About Me
+Desenvolvo aplicações web com C# e .NET. Comecei no suporte técnico, investigando problemas fiscais e financeiros com clientes de um ERP. Mais tarde, na equipe de desenvolvimento, passei a implementar as regras de negócio que antes ajudava os clientes a entender.
 
-<img align="right" width="300" src="https://i2.wp.com/allhtaccess.info/wp-content/uploads/2018/03/programming.gif?fit=1281%2C716&ssl=1" />
+## Projetos pessoais
 
-```CSharp
-var name = new Name("Leonardo","Romeiro");
-var frameworks = new List<Framework>
-{
-    new Framework("ASP.NET MVC"),
-    new Framework("Blazor"),
-    new Framework("Razor Pages"),
-    new Framework("API RESTful"),
-    new Framework("Xamarin")
-};
-var tools = new List<Tool>
-{
-    new Tool("GitHub"),
-    new Tool("Docker"),
-    new Tool("PostMan"),
-    new Tool("Visual Studio"),
-    new Tool("Visual Studio Code"),
-    new Tool("Azure Data Studio")
-};
-var languages = new List<Language>
-{
-    new Language("C#"),
-    new Language("SQL Server")
-};
-var developer = new Devoloper(name, framewoork, tools, languages);
-```
+### [Rota da Seda](https://blue-water-00754770f.4.azurestaticapps.net/projetos/rota-da-seda)
 
-## Tools with Skill
+Aplicação de vendas com catálogo público, pedidos e controle de estoque. Para preservar o histórico de cada operação, implementei o cálculo do saldo a partir das movimentações de venda e estorno.
 
-<div style="display: flex; justify-content: space-between; align-items: center;">
-  <img height="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg">
-  <img height="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg">
-  <img height="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
-  <img height="60" src="https://github.com/devicons/devicon/blob/master/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg">
-  <img height="60" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original-wordmark.svg">
-  <img height="60" src="https://github.com/devicons/devicon/blob/master/icons/azure/azure-original-wordmark.svg">
-  <a href="https://www.w3schools.com/cs/" target="_blank" style="display: flex; align-items: center;">
-    <img height="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp">
-  </a>
-  <code><img height="60" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-  <code><img height="60" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code>
-  <code><img height="60" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"></code>
-  <img height="60" src="https://github.com/devicons/devicon/blob/master/icons/xamarin/xamarin-original.svg">
-</div>
+**<img src="icons/web.svg" width="19" height="19" align="middle" alt=""> Blazor WebAssembly · <img src="icons/dotnet.svg" width="19" height="19" align="middle" alt=""> ASP.NET Core · <img src="icons/ef.svg" width="19" height="19" align="middle" alt=""> Entity Framework Core · <img src="icons/db.svg" width="19" height="19" align="middle" alt=""> SQLite**
 
-[linkedin]: https://www.linkedin.com/in/LeozinRomeiro/
+### [Fluxo de Desenvolvimento](https://blue-water-00754770f.4.azurestaticapps.net/projetos/fluxo-de-desenvolvimento)
 
-<br>
+Criei um fluxo que permite a agentes de IA retomar o desenvolvimento sem que eu precise explicar o projeto a cada demanda. O fluxo organiza as tarefas, executa testes e registra decisões técnicas. Antes do merge, testo a aplicação e reviso as alterações no Git.
+
+**<img src="icons/code.svg" width="19" height="19" align="middle" alt=""> Agentes de IA · <img src="icons/terminal.svg" width="19" height="19" align="middle" alt=""> PowerShell · <img src="icons/git.svg" width="19" height="19" align="middle" alt=""> Git · <img src="icons/dotnet.svg" width="19" height="19" align="middle" alt=""> .NET CLI**
+
+## Experiência na Atak Sistemas
+
+- **Modernização do ERP** — Participei da migração de Delphi 7 para .NET 8. Desenvolvi interfaces com Razor Pages, endpoints com ASP.NET Core e consultas com LINQ e SQL Server.
+- **Integrações fiscais** — Trabalhei com NF-e e NFS-e. Para restabelecer a emissão de NFS-e em produção após uma mudança na especificação nacional, adaptei os scripts de validação e os esquemas XML de um componente externo.
+- **Qualidade de código** — Escrevi testes com xUnit, orientei desenvolvedores trainees e dividi com outro revisor a análise das entregas de cinco a seis desenvolvedores no GitLab.
+
+Sou técnico em Desenvolvimento de Sistemas pelo SENAI.
